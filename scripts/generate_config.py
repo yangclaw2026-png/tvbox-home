@@ -9,7 +9,7 @@ OUTPUT_FILE = Path("tvbox.json")
 BASE_URL = "https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@0ff6226"
 DRPY_RUNTIME = f"{BASE_URL}/lib/drpy2.min.js"  # hjdhnx版本,依赖已替换为gh-proxy绝对URL
 SPIDER_JAR = "./jar/fan.txt"  # 播放器兼容的饭太硬 JAR 相对路径
-LIBVIO_JAR = "https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@main/jar/libvio.jar;md5;2060e2de432396fb0244d0f0f4f56702"  # 立播专用JAR(仓内备份)
+LIBVIO_JAR = "https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@main/jar/libvio.txt;md5;2060e2de432396fb0244d0f0f4f56702"  # 立播专用JAR(仓内备份)
 JAR_CLOUD = {"Cloud-drive": "tvfan/Cloud-drive.txt"}
 
 def js(name):

@@ -280,7 +280,7 @@
       "name": "📺立播┃4K",
       "type": 3,
       "api": "csp_Libvio",
-      "jar": "https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@main/jar/libvio.jar;md5;2060e2de432396fb0244d0f0f4f56702",
+      "jar": "https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@main/jar/libvio.txt;md5;2060e2de432396fb0244d0f0f4f56702",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
@@ -592,7 +592,7 @@
       "playerType": 2
     }
   ],
-  "_lastUpdate": "2026-12-06T11:30:29.053995",
+  "_lastUpdate": "2026-12-06T11:31:06.162221",
   "_stats": {
     "drpy_sources": 6,
     "jar_sources": 29,
