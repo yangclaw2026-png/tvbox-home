@@ -276,6 +276,28 @@
       }
     },
     {
+      "key": "jar_立播",
+      "name": "📺立播┃4K",
+      "type": 3,
+      "api": "csp_Libvio",
+      "jar": "https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@main/jar/libvio.jar;md5;2060e2de432396fb0244d0f0f4f56702",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": {
+        "site": [
+          "https://libvio.pw",
+          "https://libviobd.com",
+          "https://www.libviohd.com",
+          "https://libvio.host",
+          "https://www.libvio.to",
+          "https://libviofabu.com",
+          "https://libfabu.com",
+          "https://libvio.app"
+        ]
+      }
+    },
+    {
       "key": "drpy_360影视",
       "name": "📺360影视┃官源",
       "type": 3,
@@ -570,10 +592,10 @@
       "playerType": 2
     }
   ],
-  "_lastUpdate": "2026-12-04T13:38:56.037766",
+  "_lastUpdate": "2026-12-06T11:30:29.053995",
   "_stats": {
     "drpy_sources": 6,
-    "jar_sources": 28,
+    "jar_sources": 29,
     "cms_sources": 6
   }
 }

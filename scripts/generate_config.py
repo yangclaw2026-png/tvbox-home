@@ -9,6 +9,7 @@ OUTPUT_FILE = Path("tvbox.json")
 BASE_URL = "https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@0ff6226"
 DRPY_RUNTIME = f"{BASE_URL}/lib/drpy2.min.js"  # hjdhnx版本,依赖已替换为gh-proxy绝对URL
 SPIDER_JAR = "./jar/fan.txt"  # 播放器兼容的饭太硬 JAR 相对路径
+LIBVIO_JAR = "https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@main/jar/libvio.jar;md5;2060e2de432396fb0244d0f0f4f56702"  # 立播专用JAR(仓内备份)
 JAR_CLOUD = {"Cloud-drive": "tvfan/Cloud-drive.txt"}
 
 def js(name):
@@ -44,6 +45,8 @@ def generate():
         {"key":"jar_盘他","name":"🐞盘他┃嘟嘟","type":3,"api":"csp_BpanSoGuard","searchable":1,"quickSearch":1,"changeable":0,"ext":JAR_CLOUD},
         {"key":"jar_抠搜","name":"🍄抠抠┃搜搜","type":3,"api":"csp_KkSsGuard","searchable":1,"quickSearch":1,"changeable":0,"ext":JAR_CLOUD},
         {"key":"jar_UC","name":"🌈优汐┃搜搜","type":3,"api":"csp_UuSsGuard","searchable":1,"quickSearch":1,"changeable":0,"ext":JAR_CLOUD},
+
+        {"key":"jar_立播","name":"📺立播┃4K","type":3,"api":"csp_Libvio","jar":LIBVIO_JAR,"searchable":1,"quickSearch":1,"changeable":1,"ext":{"site":["https://libvio.pw","https://libviobd.com","https://www.libviohd.com","https://libvio.host","https://www.libvio.to","https://libviofabu.com","https://libfabu.com","https://libvio.app"]}},
 
         # === DRPY 源（官方源）===
         {"key":"drpy_360影视","name":"📺360影视┃官源","type":3,"api":DRPY_RUNTIME,"ext":js("360影视"),"searchable":1,"quickSearch":1,"changeable":0},
