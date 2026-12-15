@@ -302,7 +302,7 @@
       "name": "🇹🇼台湾直播┃4GTV",
       "type": 3,
       "api": "py_4gtv8",
-      "ext": "https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@/py/4gtv_live.py",
+      "ext": "https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@42118ec/py/4gtv_live.py",
       "searchable": 1,
       "quickSearch": 0,
       "changeable": 0
@@ -568,7 +568,7 @@
     {
       "name": "八小喵┃新闻电影电视剧",
       "type": 0,
-      "url": "https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@/live/ba-xiaomiao-live.m3u",
+      "url": "https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@42118ec/live/ba-xiaomiao-live.m3u",
       "playerType": 2
     },
     {
@@ -602,7 +602,7 @@
       "playerType": 2
     }
   ],
-  "_lastUpdate": "2026-12-15T21:40:03.281245",
+  "_lastUpdate": "2026-12-15T21:40:11.636271",
   "_stats": {
     "drpy_sources": 6,
     "jar_sources": 29,
