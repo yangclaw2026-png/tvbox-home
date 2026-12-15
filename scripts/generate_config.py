@@ -48,6 +48,8 @@ def generate():
 
         {"key":"jar_立播","name":"📺立播┃4K","type":3,"api":"csp_Libvio","jar":LIBVIO_JAR,"searchable":1,"quickSearch":1,"changeable":1,"ext":{"site":["https://libvio.pw","https://libviobd.com","https://www.libviohd.com","https://libvio.host","https://www.libvio.to","https://libviofabu.com","https://libfabu.com","https://libvio.app"]}},
 
+        {"key":"py_4gtv8","name":"🇹🇼台湾直播┃4GTV","type":3,"api":"py_4gtv8","ext":"https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@/py/4gtv_live.py","searchable":1,"quickSearch":0,"changeable":0},
+
         # === DRPY 源（官方源）===
         {"key":"drpy_360影视","name":"📺360影视┃官源","type":3,"api":DRPY_RUNTIME,"ext":js("360影视"),"searchable":1,"quickSearch":1,"changeable":0},
         {"key":"drpy_腾云驾雾","name":"🐧腾讯视频┃官源","type":3,"api":DRPY_RUNTIME,"ext":js("腾云驾雾"),"searchable":1,"quickSearch":1,"changeable":0},
@@ -139,7 +141,7 @@ def generate():
         "ads":["static-mozai.4gtv.tv","s3t3d2y8.afcdn.net"],
         "lives": [
             # 主列表：保留用户提供的全部新闻频道及其备用地址
-            {"name":"八小喵┃新闻电影电视剧","type":0,"url":"https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@b9bfb5e/live/ba-xiaomiao-live.m3u","playerType":2},
+            {"name":"八小喵┃新闻电影电视剧","type":0,"url":"https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@/live/ba-xiaomiao-live.m3u","playerType":2},
             # 补充列表：公开 IPv4 频道，提供主列表之外的备用线路
             {"name":"新闻直播┃Hacks补充","type":0,"url":"https://live.hacks.tools/iptv/categories/news.m3u","playerType":2},
             {"name":"中文直播┃Hacks补充","type":0,"url":"https://live.hacks.tools/iptv/languages/zho.m3u","playerType":2},
