@@ -298,11 +298,11 @@
       }
     },
     {
-      "key": "py_4gtv8",
+      "key": "drpy_台湾4GTV",
       "name": "🇹🇼台湾直播┃4GTV",
       "type": 3,
-      "api": "py_4gtv8",
-      "ext": "https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@42118ec/py/4gtv_live.py",
+      "api": "https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@0ff6226/lib/drpy2.min.js",
+      "ext": "https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@0c1f70e/js/4gtv.js",
       "searchable": 1,
       "quickSearch": 0,
       "changeable": 0
@@ -602,9 +602,9 @@
       "playerType": 2
     }
   ],
-  "_lastUpdate": "2026-12-16T13:03:18.111376",
+  "_lastUpdate": "2026-12-16T21:11:15.912466",
   "_stats": {
-    "drpy_sources": 6,
+    "drpy_sources": 7,
     "jar_sources": 29,
     "cms_sources": 6
   }
