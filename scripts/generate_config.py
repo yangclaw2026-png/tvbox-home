@@ -48,7 +48,7 @@ def generate():
 
         {"key":"jar_立播","name":"📺立播┃4K","type":3,"api":"csp_Libvio","jar":LIBVIO_JAR,"searchable":1,"quickSearch":1,"changeable":1,"ext":{"site":["https://libvio.pw","https://libviobd.com","https://www.libviohd.com","https://libvio.host","https://www.libvio.to","https://libviofabu.com","https://libfabu.com","https://libvio.app"]}},
 
-        {"key":"drpy_台湾4GTV","name":"🇹🇼台湾直播┃4GTV","type":3,"api":DRPY_RUNTIME,"ext":"https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@0c1f70e/js/4gtv.js","searchable":1,"quickSearch":0,"changeable":0},
+        {"key":"drpy_台湾4GTV","name":"🇹🇼台湾直播┃4GTV","type":3,"api":DRPY_RUNTIME,"ext":"https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@e231d24/js/4gtv.js","searchable":1,"quickSearch":0,"changeable":0},
 
         # === DRPY 源（官方源）===
         {"key":"drpy_360影视","name":"📺360影视┃官源","type":3,"api":DRPY_RUNTIME,"ext":js("360影视"),"searchable":1,"quickSearch":1,"changeable":0},
