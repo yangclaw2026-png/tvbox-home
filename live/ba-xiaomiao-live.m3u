@@ -63,6 +63,123 @@ https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 https://fta.ektv.in/live/417/master.m3u8
 #EXTINF:-1 tvg-name="NHK World Japan" group-title="日本频道",NHK World Japan
 https://freem3u.xyz/api/live/play.m3u8?vid=106
+
+#EXTINF:-1 tvg-name="ABEMA新闻" group-title="日本频道",ABEMA新闻
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fabema-news%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA会见新闻" group-title="日本频道",ABEMA会见新闻
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fnews-plus%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA综艺" group-title="日本频道",ABEMA综艺
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fabema-special%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA综艺2" group-title="日本频道",ABEMA综艺2
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fspecial-plus%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA剧映画" group-title="日本频道",ABEMA剧映画
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fdrama%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA剧映画2" group-title="日本频道",ABEMA剧映画2
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fdrama-2%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA国内剧" group-title="日本频道",ABEMA国内剧
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Flinear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fdrama-4%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA海外剧" group-title="日本频道",ABEMA海外剧
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Flinear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fdrama-3%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA中国剧" group-title="日本频道",ABEMA中国剧
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fchinese-drama%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA韩剧" group-title="日本频道",ABEMA韩剧
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fasia-drama%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA韩剧2" group-title="日本频道",ABEMA韩剧2
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fasia-drama-2%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA体育" group-title="日本频道",ABEMA体育
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fworld-sports%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA相扑" group-title="日本频道",ABEMA相扑
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fsumo%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA格斗" group-title="日本频道",ABEMA格斗
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Ffighting-sports%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA职业摔角" group-title="日本频道",ABEMA职业摔角
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Flinear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fnjpw%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA赛车" group-title="日本频道",ABEMA赛车
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fmotor-sport%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA竞艇" group-title="日本频道",ABEMA竞艇
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fboatrace%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA竞轮" group-title="日本频道",ABEMA竞轮
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fkeirin-auto%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA麻将" group-title="日本频道",ABEMA麻将
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fmahjong%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA将棋" group-title="日本频道",ABEMA将棋
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fshogi%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA钓鱼" group-title="日本频道",ABEMA钓鱼
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Flinear-abematv.akamaized.net%2Fpreview%2Fchannel%2Ffishing%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA广告集锦" group-title="日本频道",ABEMA广告集锦
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fcommercial%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA嘻哈" group-title="日本频道",ABEMA嘻哈
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fhiphop%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA なつかしアニメ00's" group-title="日本频道",ABEMA なつかしアニメ00's
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2F00s-anime-1%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA なつかしアニメ80's" group-title="日本频道",ABEMA なつかしアニメ80's
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2F80s-anime-1%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA なつかしアニメ90's" group-title="日本频道",ABEMA なつかしアニメ90's
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2F90s-anime-1%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA ABEMA アニメチャンネル" group-title="日本频道",ABEMA ABEMA アニメチャンネル
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fabema-anime%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA ABEMA アニメチャンネル2" group-title="日本频道",ABEMA ABEMA アニメチャンネル2
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fabema-anime-2%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA ABEMA アニメチャンネル3" group-title="日本频道",ABEMA ABEMA アニメチャンネル3
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Flinear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fabema-anime-3%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA アニメLIVEチャンネル" group-title="日本频道",ABEMA アニメLIVEチャンネル
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fanime-live%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA アニメLIVEチャンネル2" group-title="日本频道",ABEMA アニメLIVEチャンネル2
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Flinear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fanime-live2%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA アニメLIVEチャンネル3" group-title="日本频道",ABEMA アニメLIVEチャンネル3
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Flinear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fanime-live3%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA アニメSPECIAL2チャンネル" group-title="日本频道",ABEMA アニメSPECIAL2チャンネル
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fanime-special-2%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA アニメSPECIAL3チャンネル" group-title="日本频道",ABEMA アニメSPECIAL3チャンネル
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Flinear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fanime-special-3%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA アニメSPECIAL4" group-title="日本频道",ABEMA アニメSPECIAL4
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Flinear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fanime-special-4%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA あたしンちチャンネル" group-title="日本频道",ABEMA あたしンちチャンネル
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fatashinchi%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA 文豪ストレイドッグスチャンネル" group-title="日本频道",ABEMA 文豪ストレイドッグスチャンネル
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Flinear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fbungosd%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA ちびまる子ちゃんチャンネル" group-title="日本频道",ABEMA ちびまる子ちゃんチャンネル
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fchibimaruko%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA ちいかわチャンネル" group-title="日本频道",ABEMA ちいかわチャンネル
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Flinear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fchiikawa%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA 名探偵コナンチャンネル" group-title="日本频道",ABEMA 名探偵コナンチャンネル
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Flinear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fconan%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA 日常・青春アニメチャンネル" group-title="日本频道",ABEMA 日常・青春アニメチャンネル
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fdailylife-anime%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA ファミリーアニメ" group-title="日本频道",ABEMA ファミリーアニメ
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Ffamily-anime-1%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA ファミリーアニメ２" group-title="日本频道",ABEMA ファミリーアニメ２
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Ffamily-anime-2%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA ファミリーアニメ3チャンネル" group-title="日本频道",ABEMA ファミリーアニメ3チャンネル
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Flinear-abematv.akamaized.net%2Fpreview%2Fchannel%2Ffamily-anime-3%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA 葬送のフリーレンチャンネル" group-title="日本频道",ABEMA 葬送のフリーレンチャンネル
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Ffrieren%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA 異世界・ファンタジーアニメチャンネル" group-title="日本频道",ABEMA 異世界・ファンタジーアニメチャンネル
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fisekai-anime%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA 異世界・ファンタジーアニメ2チャンネル" group-title="日本频道",ABEMA 異世界・ファンタジーアニメ2チャンネル
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fisekai-anime-2%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA 異世界・ファンタジーアニメ3チャンネル" group-title="日本频道",ABEMA 異世界・ファンタジーアニメ3チャンネル
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fisekai-anime-3%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA 異世界・ファンタジーアニメ4チャンネル" group-title="日本频道",ABEMA 異世界・ファンタジーアニメ4チャンネル
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Flinear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fisekai-anime-4%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA 異世界・ファンタジーアニメ5チャンネル" group-title="日本频道",ABEMA 異世界・ファンタジーアニメ5チャンネル
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Flinear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fisekai-anime-5%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA ジャンプフェスタチャンネル" group-title="日本频道",ABEMA ジャンプフェスタチャンネル
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Flinear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fjumpfesta%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA 深夜アニメチャンネル" group-title="日本频道",ABEMA 深夜アニメチャンネル
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Flate-night-anime%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA ラブコメアニメチャンネル" group-title="日本频道",ABEMA ラブコメアニメチャンネル
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Flovecomedy-anime%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA ONE PIECEチャンネル" group-title="日本频道",ABEMA ONE PIECEチャンネル
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Flinear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fonepiece%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA 推しの子チャンネル" group-title="日本频道",ABEMA 推しの子チャンネル
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Foshinoko%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA アニメ ポケットモンスターチャンネル1" group-title="日本频道",ABEMA アニメ ポケットモンスターチャンネル1
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fpokemon-1%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA アニメ ポケットモンスターチャンネル2" group-title="日本频道",ABEMA アニメ ポケットモンスターチャンネル2
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Fds-linear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fpokemon-2%2Fplaylist.m3u8
+#EXTINF:-1 tvg-name="ABEMA アニメSPECIALチャンネル" group-title="日本频道",ABEMA アニメSPECIALチャンネル
+http://192.168.3.83:8765/relay?u=https%3A%2F%2Flinear-abematv.akamaized.net%2Fpreview%2Fchannel%2Fspecial-plus-7%2Fplaylist.m3u8
 #EXTINF:-1 tvg-name="周星驰" group-title="电影轮播",周星驰
 http://38.75.136.137:98/gslb/dsdqpub/lbzxc.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="周星驰" group-title="电影轮播",周星驰
