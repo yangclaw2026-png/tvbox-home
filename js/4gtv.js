@@ -56,15 +56,16 @@ var rule={
     `,
     二级:`js:
         var c = rule.chById(input);
+        var id = c ? c.id : input;
         VOD = {
             vod_id: input,
             vod_name: c ? c.name : '台湾直播',
             vod_pic: '',
             type_name: '直播',
             vod_remarks: '台湾4GTV官方直播',
-            vod_content: '播放地址由服务器定时解析,每天自动更新',
+            vod_content: '三条线路任选:哪条流畅用哪条',
             vod_play_from: '4GTV',
-            vod_play_url: '直播$' + input
+            vod_play_url: 'HiNet线$' + id + '|hinet#mozai线$' + id + '|mozai#国际线$' + id + '|mt'
         };
     `,
     搜索:`js:
@@ -75,9 +76,14 @@ var rule={
             input={jx:0,parse:0,url:'http://live.yiwo.uk:50002/index.m3u8?pid=iNEWS&sd=1080&proxy=true&token=yiwo'};
         }else{
             var parts=input.split('|');
-            var resp=request('https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@tokens/live/4gtv_urls_'+rule.urlDay()+'.json');
+            var line=parts[2]||'hinet';
+            var resp=request('https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@tokens/live/4gtv_urls_v2_'+rule.urlDay()+'.json');
             var j=JSON.parse(resp);
-            input={jx:0,parse:0,url:(j[parts[1]]||'')};
+            var v=j[parts[1]];
+            var u='';
+            if(v&&typeof v==='object'){ u=v[line]||v['hinet']||''; }
+            else if(v){ u=v; }
+            input={jx:0,parse:0,url:u};
         }
     `
 };
