@@ -568,7 +568,7 @@
     {
       "name": "八小喵┃新闻电影电视剧",
       "type": 0,
-      "url": "https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@/live/ba-xiaomiao-live.m3u",
+      "url": "https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@207ef2c/live/ba-xiaomiao-live.m3u",
       "playerType": 2
     },
     {
@@ -602,7 +602,7 @@
       "playerType": 2
     }
   ],
-  "_lastUpdate": "2026-12-16T20:56:14.256643",
+  "_lastUpdate": "2026-12-16T20:56:30.075953",
   "_stats": {
     "drpy_sources": 6,
     "jar_sources": 29,
