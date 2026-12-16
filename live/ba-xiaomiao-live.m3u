@@ -29,6 +29,20 @@ http://101.35.240.114:88/phenix.php?id=fhzx
 http://101.35.240.114:88/phenix.php?id=fhzw
 #EXTINF:-1 tvg-name="三立新闻iNEWS" group-title="台湾新闻",三立新闻iNEWS
 http://live.yiwo.uk:50002/index.m3u8?pid=iNEWS&sd=1080&proxy=true&token=yiwo
+#EXTINF:-1 tvg-name="NHK World Premium" group-title="日本频道",NHK World Premium
+https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
+#EXTINF:-1 tvg-name="NHK World Premium" group-title="日本频道",NHK World Premium
+https://media-osa.hls.nhkworld.jp/hls/wp/live/master.m3u8
+#EXTINF:-1 tvg-name="NHK World Japan" group-title="日本频道",NHK World Japan
+https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
+#EXTINF:-1 tvg-name="NHK World Japan" group-title="日本频道",NHK World Japan
+https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
+#EXTINF:-1 tvg-name="NHK World Japan" group-title="日本频道",NHK World Japan
+https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+#EXTINF:-1 tvg-name="NHK World Japan" group-title="日本频道",NHK World Japan
+https://fta.ektv.in/live/417/master.m3u8
+#EXTINF:-1 tvg-name="NHK World Japan" group-title="日本频道",NHK World Japan
+https://freem3u.xyz/api/live/play.m3u8?vid=106
 #EXTINF:-1 tvg-name="周星驰" group-title="电影轮播",周星驰
 http://38.75.136.137:98/gslb/dsdqpub/lbzxc.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="周星驰" group-title="电影轮播",周星驰
