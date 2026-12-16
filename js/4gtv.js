@@ -964,19 +964,6 @@ var CH4GTV=[
     {id:'476|fast-live199', name:'TVBS综艺台',  group:'TVBS系列'},
     {id:'477|fast-live200', name:'TVBS台剧台',  group:'TVBS系列'}
 ];
-function chById(id){
-    for(var i=0;i<CH4GTV.length;i++){ if(CH4GTV[i].id===id) return CH4GTV[i]; }
-    return null;
-}
-function listVods(cate,key){
-    var out=[];
-    for(var i=0;i<CH4GTV.length;i++){
-        var c=CH4GTV[i];
-        if((cate && c.group!==cate) || (key && c.name.indexOf(key)<0)) continue;
-        out.push({vod_id:c.id, vod_name:c.name, vod_pic:'', vod_remarks:c.group});
-    }
-    return out;
-}
 var rule={
     title:'台湾4GTV',
     host:'https://api2.4gtv.tv',
@@ -992,14 +979,35 @@ var rule={
     play_json:[{re:'*', json:{jx:0, parse:0}}],
     limit:20,
     double:false,
+    // ===== 以下方法/数据挂载在rule上,任何js:块内通过rule.xxx访问,不受作用域回收影响 =====
+    chs: CH4GTV,
+    makeAuth: function(){
+        var d=new Date();
+        var day=''+d.getUTCFullYear()+(d.getUTCMonth()+1<10?'0':'')+(d.getUTCMonth()+1)+(d.getUTCDate()<10?'0':'')+d.getUTCDate();
+        var bytes=__SHA_ROOT__.sha512.array(day+'7F3DD6981A72707B12A8C0CC80A3C96B75B9057AD55F1AE1');
+        return bytesToBase64(bytes);
+    },
+    listVods: function(cate,key){
+        var out=[];
+        for(var i=0;i<CH4GTV.length;i++){
+            var c=CH4GTV[i];
+            if((cate && c.group!==cate) || (key && c.name.indexOf(key)<0)) continue;
+            out.push({vod_id:c.id, vod_name:c.name, vod_pic:'', vod_remarks:c.group});
+        }
+        return out;
+    },
+    chById: function(id){
+        for(var i=0;i<CH4GTV.length;i++){ if(CH4GTV[i].id===id) return CH4GTV[i]; }
+        return null;
+    },
     推荐:`js:
-        VODS = listVods('', '');
+        VODS = rule.listVods('','');
     `,
     一级:`js:
-        VODS = listVods(MY_CATE, '');
+        VODS = rule.listVods(MY_CATE,'');
     `,
     二级:`js:
-        var c = chById(input);
+        var c = rule.chById(input);
         VOD = {
             vod_id: input,
             vod_name: c ? c.name : '台湾直播',
@@ -1012,7 +1020,7 @@ var rule={
         };
     `,
     搜索:`js:
-        VODS = listVods('', KEY);
+        VODS = rule.listVods('',KEY);
     `,
     lazy:`js:
         if(input==='iNEWS'){
@@ -1024,7 +1032,7 @@ var rule={
                 method:'POST',
                 headers:{
                     'User-Agent':'Dalvik/2.1.0 (Linux; U; Android 13; Android TV Build/TP1A.220624.014)',
-                    'fsDEVICE':'TV','fsVERSION':'1.5.4','4GTV_AUTH':makeAuth(),
+                    'fsDEVICE':'TV','fsVERSION':'1.5.4','4GTV_AUTH':rule.makeAuth(),
                     'Content-Type':'application/json'
                 },
                 body: JSON.stringify(payload)
