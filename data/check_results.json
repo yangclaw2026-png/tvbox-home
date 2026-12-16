@@ -2,37 +2,37 @@
   {
     "name": "光速资源",
     "status": "ok",
-    "latency": 381,
+    "latency": 426,
     "type": ""
   },
   {
     "name": "红牛资源",
     "status": "ok",
-    "latency": 196,
+    "latency": 217,
     "type": ""
   },
   {
     "name": "量子资源",
     "status": "ok",
-    "latency": 1279,
+    "latency": 1203,
     "type": ""
   },
   {
     "name": "非凡资源",
     "status": "ok",
-    "latency": 1244,
+    "latency": 1634,
     "type": ""
   },
   {
     "name": "暴风资源",
     "status": "ok",
-    "latency": 314,
+    "latency": 684,
     "type": ""
   },
   {
     "name": "速播资源",
     "status": "ok",
-    "latency": 563,
+    "latency": 489,
     "type": ""
   }
 ]
