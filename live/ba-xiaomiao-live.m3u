@@ -43,16 +43,6 @@ https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 https://fta.ektv.in/live/417/master.m3u8
 #EXTINF:-1 tvg-name="NHK World Japan" group-title="日本频道",NHK World Japan
 https://freem3u.xyz/api/live/play.m3u8?vid=106
-#EXTINF:-1 tvg-name="ABEMA新闻" group-title="日本频道",ABEMA新闻
-https://linear-abematv.akamaized.net/preview/channel/abema-news/playlist.m3u8
-#EXTINF:-1 tvg-name="ABEMA新闻" group-title="日本频道",ABEMA新闻
-https://ds-linear-abematv.akamaized.net/preview/channel/abema-news/playlist.m3u8
-#EXTINF:-1 tvg-name="ABEMA会见新闻" group-title="日本频道",ABEMA会见新闻
-https://ds-linear-abematv.akamaized.net/preview/channel/news-plus/playlist.m3u8
-#EXTINF:-1 tvg-name="ABEMA综艺" group-title="日本频道",ABEMA综艺
-https://ds-linear-abematv.akamaized.net/preview/channel/abema-special/playlist.m3u8
-#EXTINF:-1 tvg-name="ABEMA综艺" group-title="日本频道",ABEMA综艺
-https://ds-linear-abematv.akamaized.net/preview/channel/special-plus/playlist.m3u8
 #EXTINF:-1 tvg-name="周星驰" group-title="电影轮播",周星驰
 http://38.75.136.137:98/gslb/dsdqpub/lbzxc.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="周星驰" group-title="电影轮播",周星驰
