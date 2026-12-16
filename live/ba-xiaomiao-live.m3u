@@ -29,6 +29,26 @@ http://101.35.240.114:88/phenix.php?id=fhzx
 http://101.35.240.114:88/phenix.php?id=fhzw
 #EXTINF:-1 tvg-name="三立新闻iNEWS" group-title="台湾新闻",三立新闻iNEWS
 http://live.yiwo.uk:50002/index.m3u8?pid=iNEWS&sd=1080&proxy=true&token=yiwo
+#EXTINF:-1 tvg-name="民视新闻台" group-title="台湾新闻",民视新闻台
+http://192.168.3.83:8765/tw?ch=litv-ftv13
+#EXTINF:-1 tvg-name="半岛国际新闻" group-title="台湾新闻",半岛国际新闻
+http://192.168.3.83:8765/tw?ch=4gtv-live157
+#EXTINF:-1 tvg-name="民视" group-title="台湾频道",民视
+http://192.168.3.83:8765/tw?ch=4gtv-4gtv002
+#EXTINF:-1 tvg-name="民视台湾台" group-title="台湾频道",民视台湾台
+http://192.168.3.83:8765/tw?ch=4gtv-4gtv001
+#EXTINF:-1 tvg-name="民视第一台" group-title="台湾频道",民视第一台
+http://192.168.3.83:8765/tw?ch=4gtv-4gtv003
+#EXTINF:-1 tvg-name="民视综艺台" group-title="台湾频道",民视综艺台
+http://192.168.3.83:8765/tw?ch=4gtv-4gtv004
+#EXTINF:-1 tvg-name="民视影剧台" group-title="台湾频道",民视影剧台
+http://192.168.3.83:8765/tw?ch=litv-ftv09
+#EXTINF:-1 tvg-name="民视旅游台" group-title="台湾频道",民视旅游台
+http://192.168.3.83:8765/tw?ch=litv-ftv07
+#EXTINF:-1 tvg-name="TVBS综艺台" group-title="台湾频道",TVBS综艺台
+http://192.168.3.83:8765/tw?ch=fast-live199
+#EXTINF:-1 tvg-name="TVBS台剧台" group-title="台湾频道",TVBS台剧台
+http://192.168.3.83:8765/tw?ch=fast-live200
 #EXTINF:-1 tvg-name="NHK World Premium" group-title="日本频道",NHK World Premium
 https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
 #EXTINF:-1 tvg-name="NHK World Premium" group-title="日本频道",NHK World Premium
