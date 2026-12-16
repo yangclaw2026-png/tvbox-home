@@ -140,7 +140,7 @@ def generate():
         "ads":["static-mozai.4gtv.tv","s3t3d2y8.afcdn.net"],
         "lives": [
             # 主列表：保留用户提供的全部新闻频道及其备用地址
-            {"name":"八小喵┃新闻电影电视剧","type":0,"url":"https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@674c269/live/ba-xiaomiao-live.m3u","playerType":2},
+            {"name":"八小喵┃新闻电影电视剧","type":0,"url":"https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@319c1c9/live/ba-xiaomiao-live.m3u","playerType":2},
             # 补充列表：公开 IPv4 频道，提供主列表之外的备用线路
             {"name":"新闻直播┃Hacks补充","type":0,"url":"https://live.hacks.tools/iptv/categories/news.m3u","playerType":2},
             {"name":"中文直播┃Hacks补充","type":0,"url":"https://live.hacks.tools/iptv/languages/zho.m3u","playerType":2},
