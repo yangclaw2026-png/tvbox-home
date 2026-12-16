@@ -298,16 +298,6 @@
       }
     },
     {
-      "key": "drpy_台湾4GTV",
-      "name": "🇹🇼台湾直播┃4GTV",
-      "type": 3,
-      "api": "https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@0ff6226/lib/drpy2.min.js",
-      "ext": "https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@d560b32/js/4gtv.js",
-      "searchable": 1,
-      "quickSearch": 0,
-      "changeable": 0
-    },
-    {
       "key": "drpy_360影视",
       "name": "📺360影视┃官源",
       "type": 3,
@@ -602,9 +592,9 @@
       "playerType": 2
     }
   ],
-  "_lastUpdate": "2026-12-16T21:45:59.328557",
+  "_lastUpdate": "2026-12-16T21:52:48.490662",
   "_stats": {
-    "drpy_sources": 7,
+    "drpy_sources": 6,
     "jar_sources": 29,
     "cms_sources": 6
   }
