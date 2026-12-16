@@ -302,7 +302,7 @@
       "name": "🇹🇼台湾直播┃4GTV",
       "type": 3,
       "api": "https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@0ff6226/lib/drpy2.min.js",
-      "ext": "https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@e231d24/js/4gtv.js",
+      "ext": "https://testingcf.jsdelivr.net/gh/yangclaw2026-png/tvbox-home@84f9acf/js/4gtv.js",
       "searchable": 1,
       "quickSearch": 0,
       "changeable": 0
@@ -602,7 +602,7 @@
       "playerType": 2
     }
   ],
-  "_lastUpdate": "2026-12-16T21:16:09.100069",
+  "_lastUpdate": "2026-12-16T21:29:26.285613",
   "_stats": {
     "drpy_sources": 7,
     "jar_sources": 29,
